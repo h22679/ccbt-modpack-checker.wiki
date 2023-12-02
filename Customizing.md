@@ -54,4 +54,6 @@ private void checkForUpdates(ModManager modManager) {
        LOGGER.info("Update Message: " + updateMessage);
 ```
 
+I will make these more easily accessible (on a single file) in a future update.
+
 Note that you could change both the `/download` and `/modpack-checker?action=listfiles` endpoints in the config if its more convenient for you.
