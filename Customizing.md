@@ -17,4 +17,4 @@ If you want to modify the mod to use your own API, you can do so by modifying th
 }
 ```
 
-Note that you could change both the `/download` and `/modpack-checker?action=listfiles` endpoints in the config if its more convenient for you.
+Note that you could change both the `/download` and `/modpack-checker?action=listfiles` endpoints in the user config and using mod menu if its more convenient for you.
